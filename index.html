@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Copper Spoon | Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="site-header">
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#site-header">Home</a> |
+      <a href="#about">About</a> |
+      <a href="#menu">Menu</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+    <h1>The Copper Spoon</h1>
+    <p class="tagline">Warm flavours, <span class="highlight">fresh</span> ingredients, delivered to your door.</p>
+    <hr>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>About Us</h2>
+      <p>
+        The Copper Spoon began as a tiny family kitchen in the old market lane.
+        Today, we cook the same <span class="highlight">homestyle recipes</span> for hundreds of happy guests every week.<br>
+        Every dish is prepared to order with hand-picked spices and locally sourced vegetables.
+      </p>
+      <p>
+        Our chefs love experimenting, but we never compromise on comfort.<br>
+        Whether you want a quick lunch or a slow Sunday dinner, there is always
+        something on our menu that feels like home.
+      </p>
+    </section>
+
+    <section id="categories" class="card">
+      <h2>Explore Our Kitchen</h2>
+
+      <h3>Food Categories</h3>
+      <ul>
+        <li>Starters &amp; Snacks</li>
+        <li>Pizzas</li>
+        <li>Burgers &amp; Rolls</li>
+        <li>Curries &amp; Mains</li>
+        <li>Desserts</li>
+        <li>Cold Drinks</li>
+      </ul>
+
+      <h3>Top 5 Popular Items</h3>
+      <ol>
+        <li>Butter Chicken with Naan</li>
+        <li>Paneer Tikka Pizza</li>
+        <li>Masala Dosa</li>
+        <li>Peri Peri Fries</li>
+        <li>Chocolate Brownie</li>
+      </ol>
+    </section>
+
+    <section id="menu" class="card">
+      <h2>Food Menu</h2>
+      <table>
+        <caption>Today's prices are shown in Indian Rupees.</caption>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Availability</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Paneer Tikka Pizza</td>
+            <td>Pizza</td>
+            <td class="price">₹249</td>
+            <td class="available">Available</td>
+          </tr>
+          <tr>
+            <td>Butter Chicken</td>
+            <td>Curries &amp; Mains</td>
+            <td class="price">₹289</td>
+            <td class="available">Available</td>
+          </tr>
+          <tr>
+            <td>Veg Cheese Burger</td>
+            <td>Burgers &amp; Rolls</td>
+            <td class="price">₹149</td>
+            <td class="available">Available</td>
+          </tr>
+          <tr>
+            <td>Masala Dosa</td>
+            <td>Curries &amp; Mains</td>
+            <td class="price">₹179</td>
+            <td class="available">Available</td>
+          </tr>
+          <tr>
+            <td>Garlic Bread Sticks</td>
+            <td>Starters &amp; Snacks</td>
+            <td class="price">₹99</td>
+            <td class="sold-out">Sold Out</td>
+          </tr>
+          <tr>
+            <td>Chocolate Brownie</td>
+            <td>Desserts</td>
+            <td class="price">₹129</td>
+            <td class="available">Available</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="special-offer" class="card">
+      <h2>Today's Special Offer</h2>
+      <p class="offer-text"><span class="highlight">BUY 1 GET 1 FREE</span> on selected pizzas.</p>
+      <p>Order any two medium or large pizzas between 12 PM and 8 PM and pay for just one. Dine in or take away!</p>
+    </section>
+
+    <section id="media" class="card">
+      <h2>A Taste of The Copper Spoon</h2>
+      <div class="gallery">
+        <figure>
+          <img class="food-photo" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80" alt="Freshly baked pizza with melted cheese" width="600" height="400">
+          <figcaption>Our wood-fired paneer pizza.</figcaption>
+        </figure>
+        <figure>
+          <img class="food-photo" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Juicy burger with lettuce and cheese" width="600" height="400">
+          <figcaption>The classic veg cheese burger.</figcaption>
+        </figure>
+      </div>
+      <p>Listen to a short note from our kitchen:</p>
+      <audio controls>
+        <source src="data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAlKazuru0p5aBblxORkVLV2l9kKOxuru2qpmFcl9QR0VJVWV5jaCvubu3rZyJdWJSSERIUmJ1iZytt7u5r6CNeWVVSUVHUF9yhZmqtru6saOQfWlXS0VGTlxugZantLu6s6aUgGxaTUZFTFlqf5Kksrq7tamXg3BdT0ZFSlZne46hsLm7t6ubh3NgUUdFSVNkd4uerri8uK6ei3dkU0lFR1Fgc4ebq7e7ubChjntnVkpFRk9dcIOXqbW7urKkkn9qWUxFRk1abICUprO6u7SnloFuXE5GRUtXaX2Qo7G6u7aqmYVyX1BHRUlVZXmNoK+5u7etnIl1YlJIREhSYnWJnK23u7mvoI15ZVVJRUdQX3KFmaq2u7qxo5B9aVdLRUZOXG6Blqe0u7qzppSAbFpNRkVMWWp/kqSyuru1qZeDcF1PRkVKVmd7jqGwubu3q5uHc2BRR0VJU2R3i56uuLy4rp6Ld2RTSUVHUWBzh5urt7u5sKGOe2dWSkVGT11wg5eptbu6sqSSf2pZTEVGTVpsgJSms7q7tKeWgW5cTkZFS1dpfZCjsbq7tqqZhXJfUEdFSVVleY2gr7m7t62ciXViUkhESFJidYmcrbe7ua+gjXllVUlFR1BfcoWZqra7urGjkH1pV0tFRk5cboGWp7S7urOmlIBsWk1GRUxZan+SpLK6u7Wpl4NwXU9GRUpWZ3uOobC5u7erm4dzYFFHRUlTZHeLnq64vLiunot3ZFNJRUdRYHOHm6u3u7mwoY57Z1ZKRUZPXXCDl6m1u7qypJJ/allMRUZNWmyAlKazuru0p5aBblxORkVLV2l9kKOxuru2qpmFcl9QR0VJVWV5jaCvubu3rZyJdWJSSERIUmJ1iZytt7u5r6CNeWVVSUVHUF9yhZmqtru6saOQfWlXS0VGTlxugZantLu6s6aUgGxaTUZFTFlqf5Kksrq7tamXg3BdT0ZFSlZne46hsLm7t6ubh3NgUUdFSVNkd4uerri8uK6ei3dkU0lFR1Fgc4ebq7e7ubChjntnVkpFRk9dcIOXqbW7urKkkn9qWUxFRk1abA==" type="audio/wav">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <section id="order" class="card">
+      <h2>Order Now</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Customer Information</legend>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="customer-name">Name</label>
+              <input type="text" id="customer-name" name="customer-name" placeholder="Your full name" required>
+            </div>
+            <div class="form-field">
+              <label for="customer-email">Email</label>
+              <input type="email" id="customer-email" name="customer-email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-field">
+              <label for="customer-phone">Phone Number</label>
+              <input type="tel" id="customer-phone" name="customer-phone" placeholder="98765 43210" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Food Selection</legend>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="food-item">Food item</label>
+              <select id="food-item" name="food-item">
+                <option value="">Choose an item</option>
+                <option value="paneer-tikka-pizza">Paneer Tikka Pizza - ₹249</option>
+                <option value="butter-chicken">Butter Chicken - ₹289</option>
+                <option value="veg-cheese-burger">Veg Cheese Burger - ₹149</option>
+                <option value="masala-dosa">Masala Dosa - ₹179</option>
+                <option value="chocolate-brownie">Chocolate Brownie - ₹129</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="quantity">Quantity</label>
+              <input type="number" id="quantity" name="quantity" min="1" max="20" value="1">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Size</legend>
+          <div class="choice-group">
+            <label><input type="radio" name="size" value="small"> Small</label>
+            <label><input type="radio" name="size" value="medium" checked> Medium</label>
+            <label><input type="radio" name="size" value="large"> Large</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Extra Toppings</legend>
+          <div class="choice-group">
+            <label><input type="checkbox" name="topping" value="extra-cheese"> Extra Cheese</label>
+            <label><input type="checkbox" name="topping" value="mushroom"> Mushroom</label>
+            <label><input type="checkbox" name="topping" value="olives"> Olives</label>
+            <label><input type="checkbox" name="topping" value="jalapeno"> Jalapeno</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Address</legend>
+          <div class="form-field">
+            <label for="delivery-address">Delivery address</label>
+            <textarea id="delivery-address" name="delivery-address" rows="4" placeholder="Flat, street, landmark, city and PIN code" required></textarea>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-order">Order Now</button>
+          <button type="reset" class="btn btn-reset">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Visit or Contact Us</h2>
+      <p>
+        <strong>Address:</strong> 12 Market Lane, Near Pearl Circle, Jaipur, Rajasthan 302001<br>
+        <strong>Phone:</strong> <a href="tel:+911412345678">+91 141 234 5678</a><br>
+        <strong>Email:</strong> <a href="mailto:hello@thecopperspoon.example">hello@thecopperspoon.example</a>
+      </p>
+      <p class="social-links">
+        Follow us on
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> |
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> |
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+      </p>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <p>&copy; 2026 The Copper Spoon. Made with care and extra cheese.</p>
+    <p>Prepared by Aditya</p>
+    <p><a href="#site-header">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
